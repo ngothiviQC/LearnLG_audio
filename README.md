@@ -1,6 +1,6 @@
-# LearnLG-audio
+# LearnLG_audio
 
-File audio của [LearnLG](https://github.com/ngothiviQC/LearnLG), phát qua GitHub Pages: `https://ngothiviqc.github.io/LearnLG-audio/<đường dẫn>`.
+File audio của [LearnLG](https://github.com/ngothiviQC/LearnLG), phát qua GitHub Pages: `https://ngothiviqc.github.io/LearnLG_audio/<đường dẫn>`.
 
 Tách khỏi repo chính để web (Firebase Hosting) nhẹ và không tốn hạn mức băng thông Firebase.
 GitHub Pages trả `Access-Control-Allow-Origin: *` và hỗ trợ tải từng phần (range), nên web tải bằng `fetch()` và tua theo mốc giây được.
