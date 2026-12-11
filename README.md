@@ -15,3 +15,5 @@ GitHub Pages trả `Access-Control-Allow-Origin: *` và hỗ trợ tải từng 
 
 Định dạng: MP3 mono. `audio/b*.mp3` đã nén từ 128 kbps xuống 48 kbps CBR, 44,1 kHz (`lame --mp3input -m m --cbr -b 48`); lệch thời gian đo bằng Chrome: −12 ms, đồng đều trên cả file.
 Giữ nguyên tên và đường dẫn: thêm hoặc sửa file thì giữ đúng cấu trúc thư mục như trên.
+
+`dictation-audio/`: nghe chép chính tả IELTS (`inter-NN`, `adv-NN`). Các file `adv-` ngoài bài 02 và 07 là bản đọc giọng máy (edge-tts, en-US-AriaNeural).
