@@ -12,6 +12,7 @@ GitHub Pages trả `Access-Control-Allow-Origin: *` và hỗ trợ tải từng 
 | `audio/noi/` | Luyện nói |
 | `audio/talk/` | Hội thoại Lộ trình |
 | `tv/`, `rm/`, `sd/` | Từ vựng, Lộ trình, Số đếm |
+| `han/NNN.mp3` | Tiếng Hàn Sơ cấp 1: đĩa CD của giáo trình (001–084 = CD1, 085–153 = CD2, file = 84 + số track). MP3 mono 48 kbps |
 
 Định dạng: MP3 mono. `audio/b*.mp3` đã nén từ 128 kbps xuống 48 kbps CBR, 44,1 kHz (`lame --mp3input -m m --cbr -b 48`); lệch thời gian đo bằng Chrome: −12 ms, đồng đều trên cả file.
 Giữ nguyên tên và đường dẫn: thêm hoặc sửa file thì giữ đúng cấu trúc thư mục như trên.
